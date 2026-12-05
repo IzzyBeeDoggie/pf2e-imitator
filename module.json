@@ -1,0 +1,80 @@
+{
+  "id": "imitator-class",
+  "title": "Imitator Class",
+  "version": "1.0.0",
+  "manifest": "https://github.com/IzzyBeeDoggie/pf2e-imitator/releases/latest/download/module.json",
+  "download": "https://github.com/IzzyBeeDoggie/pf2e-imitator/releases/download/1.0.0/module.zip",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "15"
+  },
+  "authors": [
+    {
+      "name": "Izzybee",
+      "discord": "izzybeegm",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "imitator-class": {
+      "pf2e-homebrew": {
+        "featTraits": {
+          "imitator": 
+            {"label": "Imitator",
+              "description": "This indicates abilities from the imitator class."
+            },
+          "monster":  
+            {"label": "Monster", 
+              "description": "A monster ability is an ability stolen by an Imitator for their own use."
+            },
+          "monster-flourish": 
+            {"label": "Monster Flourish",
+              "description": "A monster flourish ability is an extrordinarily strong ability, typically this trait is given by the GM to specific abilities. Monster Flourish abilities may only be used once per combat, and you may only use one Monster Flourish traited ability per turn."
+            }
+        },
+        "classTraits": {
+          "imitator": 
+            {"label": "Imitator",
+              "description": "This indicates abilities from the imitator class."
+            },
+          "monster":  
+          {"label": "Monster", 
+            "description": "A monster ability is an ability stolen by an Imitator for their own use."
+          },
+          "monster-flourish": 
+          {"label": "Monster Flourish",
+            "description": "A monster flourish ability is an extrordinarily strong ability, typically this trait is given by the GM to specific abilities. Monster Flourish abilities may only be used once per combat, and you may only use one Monster Flourish traited ability per turn."
+          }
+        }
+      }
+    }
+  },
+  "packs": [
+    {
+      "name": "imitator-class",
+      "label": "Imitator Class",
+      "path": "packs/items",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "monster-repertoire",
+      "label": "Monster Repertoire",
+      "path": "packs/journal",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    }
+  ],
+  "description": ""
+}
